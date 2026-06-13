@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "uas-praktikum-ka-e10d5",
+  "private_key_id": "697ada0bd6df4cbfb35e842186d9299d0d151892",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDCZFktrj7UCH2g\n9o0aV12VbN7dqOHr//EP+qGaZ+85VFZ7s/prT+aMsOg4DPLo4Usl8IHNnrJr4rnk\nTQQUjK0qFkWVsLRagP5imQRTGXZ0vxQVjhpzzukJhYfVyyiZze7fW45YRFoALJWa\nRXNLZITvvuy226iBIiTIldxqgMUyvD2RoHHhMLkiLHjchTSA/Xez82282C3lqhNq\nHDm0Oe4vPRkQDLpf9Dpd/cP6jQlnp3hGq80KhSe4UinvSO9JK9WpB6FJVfjadSbT\n/cZGWp4wGPFQOlbdrJp+qnXzffeX/hiOD2OPSkPa3z1EVqXtioTY0jOI3JeBoB6B\nnD++52I/AgMBAAECggEAGl95kdmqqyLzwwYazVC+YOrCWcRIfQzeQagOi1+VHxay\nx676nIXckN3iGNNOPrYXd0WSoWOUb/qfSbqr1mCM5cGGc0aOpsYKvTRmrSIukKw+\nfKYo2elfyGuWADVt2WANC786J/4t+l68yo9S6GRHfNdO+jKsQR4cFh1EKCw26ij5\n43rlU4TCKsxChNXMoSZD0JsSbTkkLDsk41x1uKkZPbpFucHEUs3Adk8KXt5XM2At\nEaoT/yKtKf+zbLey7c9UUZvrjtc3j7lrhaZ+T2tBAs9ORGXt01CVho0zLBSrAOx6\nkImmPkHfJnTlZ0CY5EKTQmTgayyk64os9s/XE9X+oQKBgQDjzOGhs6skUxYGCSkD\nVqhp0N52fXOALFd2YTLsKJvLy7Hxu+9NExKya5hF2KMOlWPrcNhlklvrrr6nm+KP\nb1cDZC7Cu2BBPTocfzyCyrG7aQtXAxKBn9/pmhxJOejyYbIhTdUZ+wOINqscMOiG\n3O40GnJOa8ZHlBOtuxajEz3/ZwKBgQDadL0GKR+vgJt81TtnWAwpzzpsYm+jEdln\nqLASTCLoNH37i2kNRZqgr+asPaYprw87UeL7GXRCEHYejws/gLPq++GRwPUDwHGh\n9S8Y0NHuVLhis+siAPDFpeIGc8Gd6vjszIQHvnaGk+fuIPtLXF5KuhwEqxQLZcC2\nYq+ruoG3aQKBgQC7tK0PQy74ZYY2PwIOgC+R0cwdss2jheYj43/EXMnTqercl9Fd\nnyO+5S26EAJ8F9kXvgpx16HqmDj9f1O2gTYf00M8ro1n9H2X0bgYxdCh7rKrZhqv\nuP8WTCiWpiMu5hWTn8DDAbUtXm6schiIWC/nuwsJV4EwpfF5LDpA8bAabQKBgQCc\nO5zsCQEmLN4GuyEO2cNpK1FnLkcU4rEPF29Exrq4QsJO4fcxjLP3c5WPXU+2xAIq\ntHeWiS/CB6/STw8GTW9fAODjspIIKtuZrpYOM1nQDzsHLBFfcji/wdESODsiS2fX\nQrSyLR7rRGA8x82wqdCttMhQ9mERfaYDSjTEplAa8QKBgQCO2fe9N04fbtiedMX4\nnio2lhdep4ipsdSM/++p5ftdeLB6qJaup91n7HDlQDPeR9Bg09SXDr+sbFUjYGYF\n/yX5WPEAf34J4inKPp5s0UjmYhwMokcGz8/UpoXuMgCapHBA6iJCmvlVtOCL0QHz\nSmDv8OQjbK/ktoe3xn3J9dOMvw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@uas-praktikum-ka-e10d5.iam.gserviceaccount.com",
+  "client_id": "106921960188459859413",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40uas-praktikum-ka-e10d5.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
